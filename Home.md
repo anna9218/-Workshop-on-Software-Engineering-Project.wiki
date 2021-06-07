@@ -23,9 +23,9 @@ Welcome to the Workshop Project wiki!
 - [Version's Summary](https://github.com/WorkshopSEGroup/WorkshopProject/wiki/Version-Summarize)
 
 ## Authors
-> - Einat Shoval 
-> - Eden Tam
 > - Anna Miroshnichenko
+> - Eden Tam
+> - Einat Shoval
 > - Yarin Cohen
 > - Eytan-Ivan Reuven
 
